@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CommerceIQ: Start Backend (FastAPI)",
+      "type": "shell",
+      "command": "C:\\Users\\DELL\\AppData\\Local\\Python\\bin\\python.exe -m uvicorn main:app --host 127.0.0.1 --port 8000 --reload",
+      "options": {
+        "cwd": "${workspaceFolder}/backend"
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "CommerceIQ: Start Frontend (React + Vite)",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": {
+        "cwd": "${workspaceFolder}/frontend"
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "CommerceIQ: Run Full Stack",
+      "dependsOn": [
+        "CommerceIQ: Start Backend (FastAPI)",
+        "CommerceIQ: Start Frontend (React + Vite)"
+      ],
+      "dependsOrder": "parallel",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}

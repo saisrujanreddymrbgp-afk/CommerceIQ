@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ciq-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0F24"/>
+      <stop offset="100%" stop-color="#141C3A"/>
+    </linearGradient>
+    <linearGradient id="ciq-accent" x1="12" y1="52" x2="52" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="55%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="ciq-bars" x1="20" y1="46" x2="46" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#ciq-bg)"/>
+  <rect x="1" y="1" width="62" height="62" rx="15" stroke="url(#ciq-accent)" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M23 21V18.5C23 13.8056 27.0294 10 32 10C36.9706 10 41 13.8056 41 18.5V21" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M15 21H49L46.5 49.5C46.25 52.05 44.1 54 41.54 54H22.46C19.9 54 17.75 52.05 17.5 49.5L15 21Z" fill="#0F172A" fill-opacity="0.85" stroke="url(#ciq-accent)" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="22" y="38" width="4.5" height="9" rx="1.5" fill="#38BDF8"/>
+  <rect x="29.75" y="32" width="4.5" height="15" rx="1.5" fill="#6366F1"/>
+  <rect x="37.5" y="27" width="4.5" height="20" rx="1.5" fill="url(#ciq-bars)"/>
+  <path d="M21 33L29.5 26.5L34.5 29L43.5 21.5" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38.5 21.5H43.5V26.5" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
